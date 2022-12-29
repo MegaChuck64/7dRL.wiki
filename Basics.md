@@ -24,12 +24,12 @@ There's so many options here. WPF runs on DirectX I believe. WPFInterop does som
 Whatever, I don't care. This game is windows only, sorry.
 ***
 
-### Val Antonini's AStarLite
+## Val Antonini's AStarLite
 
 Why write my own A* implementation?
 ***
 
-### Eric Lippert's Shadow Caster
+## Eric Lippert's Shadow Caster
 
 Used to calculate field of view. Might be limiting and need to be implemented myself, but for now this works.
 ***
